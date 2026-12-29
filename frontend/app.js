@@ -21,7 +21,7 @@ function afficherConsultations(consultations) {
         const price = creerElement("p", "price");
         const priceLabel = creerElement("span", "price-value");
         priceLabel.textContent = `${Number(consultation.prix).toLocaleString("fr-FR")}`;
-        const priceUnit = creerElement("span", "price-unit", "devise à confirmer");
+        const priceUnit = creerElement("span", "price-unit", "FCFA");
         price.append(priceLabel, document.createTextNode(" "), priceUnit);
 
         card.append(service, title, duration, price);
@@ -71,7 +71,11 @@ function afficherPraticiens(praticiens) {
             const description = creerElement("span", "tariff-description");
             const serviceName = creerElement("strong", "", tarif.nom);
             const duration = creerElement("small", "", `${tarif.duree} min`);
-            const price = creerElement("strong", "tariff-price", Number(tarif.prix).toLocaleString("fr-FR"));
+            const price = creerElement(
+                "strong",
+                "tariff-price",
+                `${Number(tarif.prix).toLocaleString("fr-FR")} FCFA`
+            );
 
             description.append(serviceName, duration);
             item.append(description, price);

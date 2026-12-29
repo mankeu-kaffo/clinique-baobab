@@ -9,8 +9,8 @@ les profils, créneaux hebdomadaires et tarifs associés à chaque spécialité.
 
 La réponse contient `success: true` et un tableau `data`. Chaque entrée comprend
 un identifiant, un nom, un service, une durée en minutes et un prix numérique.
-Les prix sont repris du catalogue initial ; leur devise et leur validité doivent
-être confirmées par la clinique avant tout affichage de paiement.
+Les prix sont repris du catalogue initial et exprimés en FCFA ; leur validité
+doit être confirmée par la clinique avant tout affichage de paiement.
 
 Pour filtrer par service, utiliser par exemple
 `GET /api/consultations?service=dentaire`. Les services valides sont retournés

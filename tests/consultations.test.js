@@ -81,12 +81,15 @@ test("the home, consultations, and practitioners pages are served separately", a
     assert.equal(consultationsResponse.status, 200);
     assert.equal(praticiensResponse.status, 200);
     assert.match(home, /Nos consultations/);
+    assert.match(home, /Tarifs indicatifs en FCFA/);
     assert.match(home, /aria-current="page">Accueil/);
     assert.match(home, /href="\/praticiens\.html"/);
     assert.match(home, /href="\/consultations\.html"/);
     assert.match(consultations, /Consultations et tarifs/);
+    assert.match(consultations, /Tarifs indicatifs en FCFA/);
     assert.match(consultations, /id="consultation-grid"/);
     assert.match(praticiens, /Praticiens, tarifs et disponibilités/);
+    assert.match(praticiens, /Tarifs indicatifs en FCFA/);
     assert.match(praticiens, /href="\/consultations\.html"/);
     assert.equal(scriptResponse.status, 200);
 });
