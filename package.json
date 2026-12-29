@@ -1,0 +1,19 @@
+
+{
+  "name": "clinique-baobab",
+  "version": "1.0.0",
+  "description": "Plateforme de rendez-vous médicaux - Clinique Baobab",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

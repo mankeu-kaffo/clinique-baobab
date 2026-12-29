@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f8f5">
+    <meta name="description" content="Consultez les dix consultations et leurs tarifs indicatifs à la Clinique Baobab.">
+    <title>Clinique Baobab | Consultations</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/" aria-label="Clinique Baobab, accueil">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>Clinique <strong>Baobab</strong></span>
+        </a>
+        <nav aria-label="Navigation principale">
+            <a href="/" aria-current="page">Accueil</a>
+            <a href="/consultations.html">Consultations</a>
+            <a href="/praticiens.html">Praticiens</a>
+        </nav>
+        <a class="header-cta" href="#consultations">Voir les tarifs</a>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="hero-copy">
+                <p class="eyebrow">CLINIQUE BAOBAB</p>
+                <h1>Votre santé, au cœur de nos priorités.</h1>
+                <p class="hero-description">
+                    Découvrez nos dix consultations et leurs tarifs indicatifs.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#consultations">Découvrir les consultations</a>
+                    <a class="button button-secondary" href="/praticiens.html">Voir les praticiens</a>
+                </div>
+            </div>
+            <aside class="hero-note" aria-label="Information importante">
+                <span class="note-icon" aria-hidden="true">+</span>
+                <p><strong>Une information claire</strong><br>Les tarifs affichés sont des exemples à confirmer auprès de la clinique.</p>
+            </aside>
+        </section>
+
+        <section class="section" id="consultations">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">NOS SERVICES</p>
+                    <h2>Nos consultations</h2>
+                </div>
+                <p class="section-intro">Choisissez le service adapté à votre besoin.</p>
+            </div>
+            <p class="data-notice">Tarifs indicatifs : la devise et les montants sont à confirmer par la clinique.</p>
+            <p class="loading-message" id="consultations-status" role="status" aria-live="polite">Chargement des consultations…</p>
+            <div class="card-grid" id="consultation-grid" aria-busy="true"></div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="/">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>Clinique <strong>Baobab</strong></span>
+        </a>
+        <p>Projet académique — informations et disponibilités de démonstration.</p>
+    </footer>
+</body>
+</html>

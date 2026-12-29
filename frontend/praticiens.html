@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f8f5">
+    <meta name="description" content="Consultez les praticiens, tarifs et créneaux de démonstration de la Clinique Baobab.">
+    <title>Clinique Baobab | Praticiens et tarifs</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/" aria-label="Clinique Baobab, accueil">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>Clinique <strong>Baobab</strong></span>
+        </a>
+        <nav aria-label="Navigation principale">
+            <a href="/">Accueil</a>
+            <a href="/consultations.html">Consultations</a>
+            <a href="/praticiens.html" aria-current="page">Praticiens</a>
+        </nav>
+        <a class="header-cta" href="/consultations.html">Voir les consultations</a>
+    </header>
+
+    <main>
+        <section class="practitioners-section">
+            <div class="section">
+                <a class="back-link" href="/">← Retour à l'accueil</a>
+                <div class="section-heading page-heading">
+                    <div>
+                        <p class="eyebrow">NOTRE ÉQUIPE</p>
+                        <h1>Praticiens, tarifs et disponibilités</h1>
+                    </div>
+                    <p class="section-intro">Retrouvez les consultations proposées par chaque spécialité et les créneaux hebdomadaires d'exemple.</p>
+                </div>
+                <p class="data-notice">Profils et créneaux fictifs pour le projet académique — aucune réservation n'est effectuée. Tarifs indicatifs, devise à confirmer.</p>
+                <p class="loading-message" id="praticiens-status" role="status" aria-live="polite">Chargement des praticiens…</p>
+                <div class="card-grid practitioner-grid" id="practitioner-grid" aria-busy="true"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="/">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>Clinique <strong>Baobab</strong></span>
+        </a>
+        <p>Projet académique — informations et disponibilités de démonstration.</p>
+    </footer>
+</body>
+</html>
